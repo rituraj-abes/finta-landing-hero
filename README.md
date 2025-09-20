@@ -1,5 +1,7 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+Website’s hero section built using Next.js, TypeScript (TSX) and Vanilla CSS. This project focuses on replicating the design and responsiveness of the landing hero component for practice and learning purposes.
+
 ## Getting Started
 
 First, run the development server:
